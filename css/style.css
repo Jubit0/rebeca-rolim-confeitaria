@@ -1,0 +1,98 @@
+body{
+font-family: "Playfair Display", serif;
+background: url("../assets/background.png");
+background-repeat: no-repeat;
+background-position: center center;
+background-attachment: fixed;
+background-size: cover;
+min-height: 100vh;
+margin: 0;
+font-size: 18px;
+line-height: 1.3;
+}
+
+.avatar img {
+    width: 100px;
+    border-radius: 100%;
+}
+
+.container {
+    width: 334px;
+    margin: 0 auto;
+}
+
+header{
+    padding: 40px 0;
+}
+
+header h1{
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+header .container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.links{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.links a{
+    font-weight: 600;
+    text-decoration: none;
+    color: black;
+    text-align: center;
+    border: 0px solid black;
+    border-radius: 40px;
+    padding: 10px;
+    background-color: pink;
+    -webkit-box-shadow: -1px 6px 10px 2px rgba(0,0,0,0.72); 
+box-shadow: -1px 6px 10px 2px rgba(0,0,0,0.72);
+}
+
+.links a {
+    background-repeat: no-repeat;
+    background-position: center left 15px;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.links a:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 5px 0 0 black;
+}
+
+.links a.pascoa{
+    background-image: url(../assets/pascoa.svg);   
+}
+
+.links a.whatsapp{
+    background-image: url(../assets/dialogue.svg);   
+}
+
+.links a.instagram{
+    background-image: url(../assets/instagram.svg);   
+}
+
+.links a.menu{
+    background-image: url(../assets/menu.svg);   
+}
+
+footer {
+    text-align: center;
+    padding: 80px 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+}
