@@ -125,51 +125,6 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   margin-bottom: 18px;
 }
 
-.categoria-titulo {
-  font-family: "Playfair Display", serif;
-  font-size: 20px;
-  margin: 18px 0 8px;
-  padding-bottom: 4px;
-  border-bottom: 2px dashed var(--borda);
-}
-
-.categoria-titulo:first-child { margin-top: 4px; }
-
-.itens { list-style: none; }
-
-.item {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  padding: 10px 0;
-}
-
-.item + .item { border-top: 1px solid #f3dde3; }
-
-.item img {
-  width: 56px;
-  height: 56px;
-  border-radius: 14px;
-  object-fit: cover;
-  flex-shrink: 0;
-}
-
-.item > div { flex: 1; }
-
-.item-nome { font-weight: 600; }
-
-.item-descricao {
-  color: var(--texto-suave);
-  font-size: 15px;
-}
-
-.item-preco {
-  font-weight: 700;
-  white-space: nowrap;
-  font-size: 15px;
-  padding-top: 2px;
-}
-
 .campo { margin-bottom: 14px; }
 
 .campo label {
@@ -261,8 +216,6 @@ img { max-width: 100%; }
 }
 .botao-enviar { min-height: 54px; }
 .campo input, .campo select, .campo textarea { min-height: 50px; }
-.item > div { min-width: 0; }
-.item-nome, .item-descricao { overflow-wrap: break-word; }
 .secao-titulo { font-size: clamp(28px, 8vw, 34px); }
 
 @media (max-width: 640px) {
@@ -274,8 +227,6 @@ img { max-width: 100%; }
   .pagina { width: calc(100% - 24px); }
   .secao { padding: 20px 16px; border-radius: 20px; }
   .link-botao { padding: 13px 20px 13px 52px; }
-  .item { flex-wrap: wrap; }
-  .item-preco { margin-left: auto; }
 }
 @media (min-width: 900px) {
   .pagina { width: min(500px, calc(100% - 48px)); padding-top: 56px; }

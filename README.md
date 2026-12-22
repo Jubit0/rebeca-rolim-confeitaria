@@ -2,7 +2,7 @@
 
 Página de links que fiz para a Rebeca Rolim Confeitaria, negócio real de
 bolos e doces aqui do Cariri. É o endereço único que vai na bio do
-Instagram: catálogo, orçamento e contato num lugar só, pensado para abrir
+Instagram: links, orçamento e contato num lugar só, pensado para abrir
 rápido no celular do cliente.
 
 ## Por que refiz
@@ -14,9 +14,9 @@ links reais e deixei para depois. Depois nunca chegou.
 
 Nesta versão nada fica pela metade:
 
-- O **catálogo mora dentro da página**, com categorias (bolos, doces,
-  salgados) e itens editáveis. Preço ainda não preenchido aparece como
-  "Sob consulta", sem inventar valor.
+- A página é **links + orçamento**, sem vitrine central de catálogo. Os
+  dados de cardápio continuam preservados na config/API para uso futuro,
+  mas não são renderizados.
 - O **orçamento é um formulário** (nome, tipo de encomenda, data, para
   quantas pessoas, detalhes) que monta a mensagem e abre o WhatsApp da
   confeitaria já preenchido. Ela recebe o pedido organizado em vez de
@@ -37,7 +37,7 @@ Front e back separados, sem framework e sem dependência externa:
 - `backend/` — servidor Node usando só módulos nativos. Serve o front e
   a API (`/api/config`, `/api/cliques`, `/api/estatisticas`).
 - `config/links.json` — **o único arquivo que precisa ser editado** para
-  trocar link, texto, item do catálogo ou preço. Guia em
+  trocar link ou texto (e manter os dados de cardápio guardados). Guia em
   [docs/como-editar-links.md](docs/como-editar-links.md).
 
 Um detalhe que fez diferença: o fundo original era um PNG de 7,4 MB.
@@ -59,9 +59,9 @@ O código está completo; o que falta é informação da confeitaria, tudo
 configurável em `config/links.json`:
 
 - número de WhatsApp que recebe os orçamentos;
-- produtos, descrições e preços reais do catálogo (os itens atuais são
-  exemplos marcados para editar);
-- fotos dos produtos (campo `foto` de cada item);
+- número de WhatsApp é o dado que destrava o formulário; produtos,
+  preços e fotos só voltam a importar se a vitrine for reativada um dia
+  (os dados atuais seguem guardados na config);
 - URL do cardápio de Páscoa, quando chegar a época.
 
 Limitações e o raciocínio por trás das escolhas estão em

@@ -28,16 +28,17 @@ function carregarConfig(caminho) {
  * "Cardápio de Páscoa" e "Catálogo" apontavam para "#" e o cliente clicava
  * num botão que não levava a lugar nenhum. Agora item sem link real fica
  * escondido até a URL ser preenchida na config.
- * As exceções são os itens internos da página — "orcamento" (abre o
- * formulário) e "catalogo" (rola até a seção de cardápio) — que funcionam
- * sem URL externa. Nada de botão morto ou "em breve": ou o item funciona,
- * ou ele não aparece.
+ * A exceção é o item interno "orcamento" (abre o formulário), que funciona
+ * sem URL externa. A vitrine de catálogo saiu da página: um eventual link
+ * legado com tipo "catalogo" é filtrado aqui, embora os dados de
+ * "cardapio" continuem preservados e servidos na config pública.
+ * Nada de botão morto ou "em breve": ou o item funciona, ou ele não aparece.
  */
-const TIPOS_INTERNOS = new Set(['orcamento', 'catalogo']);
+const TIPOS_INTERNOS = new Set(['orcamento']);
 
 function configPublica(config) {
   const links = config.links
-    .filter((link) => TIPOS_INTERNOS.has(link.tipo) || (link.url && link.url.trim() !== ''))
+    .filter((link) => link.tipo !== 'catalogo' && (TIPOS_INTERNOS.has(link.tipo) || (link.url && link.url.trim() !== '')))
     .map((link) => ({
       id: link.id,
       titulo: link.titulo,

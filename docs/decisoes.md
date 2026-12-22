@@ -10,15 +10,15 @@ não volta para tentar de novo.
 
 ## O que mudou
 
-- **Catálogo dentro da página**, com categorias e itens editáveis na
-  config, em vez de link externo que nunca existiu.
+- **Sem vitrine central de catálogo**: a página ficou links + orçamento.
+  Os dados de cardápio seguem preservados na config/API, sem renderização.
 - **Formulário de orçamento** que monta a mensagem (nome, tipo de
   encomenda, data, pessoas, detalhes) e abre o WhatsApp já preenchido.
   A Rebeca recebe o pedido organizado em vez de um "oi, quanto é o bolo?".
 - **Link sem URL não aparece.** Item sazonal (Páscoa) fica escondido
   fora de época em vez de virar botão quebrado.
-- **Preço vazio vira "Sob consulta"** — melhor que inventar valor ou
-  deixar o item pela metade.
+- **Preço vazio vira "Sob consulta"** nos dados servidos pela API —
+  melhor que inventar valor se a vitrine um dia voltar.
 - **Fallback embutido no front**: se a API cair ou a página for
   hospedada como arquivo estático, ela continua completa.
 - **Fundo recomprimido**: o `background.png` original tinha 7,4 MB
@@ -35,8 +35,8 @@ não volta para tentar de novo.
 - O número de WhatsApp, os preços e as fotos dos produtos dependem de
   dado real da confeitaria e ficam na config para preencher — o código
   não inventa nenhum deles.
-- Os itens do catálogo que acompanham o projeto são exemplos marcados
-  como "(exemplo — editar)"; servem para mostrar o formato.
+- Os itens de cardápio guardados na config são exemplos marcados como
+  "(exemplo — editar)"; não aparecem na página.
 - Sem painel administrativo: editar é abrir o `config/links.json`. Para
   quem mantém a página (eu), é mais rápido que construir um admin; se a
   Rebeca quiser editar sozinha um dia, aí sim vale um painel.

@@ -1,7 +1,7 @@
 {
   "_instrucoes": "Este é o único arquivo que precisa ser editado para trocar links, textos e cardápio. Guia completo em docs/como-editar-links.md. Link com \"url\" vazia não aparece na página — preencha a URL para ele voltar a aparecer.",
   "cardapio": {
-    "_instrucoes": "Catalogo exibido dentro da propria pagina. Edite categorias, itens, descricoes e precos aqui. Os itens abaixo sao EXEMPLOS editaveis para mostrar o formato - trocar pelos produtos reais. Preco vazio ou 'sob consulta' aparece como 'Sob consulta'; preencher com o valor real quando houver (ex.: 'R$ 80,00'). Foto do produto: campo 'foto' com caminho em frontend/assets/ ou URL; vazio = sem foto.",
+    "_instrucoes": "Dados do cardapio preservados na config/API, sem vitrine na pagina (removida a pedido). Edite categorias, itens, descricoes e precos aqui se forem reutilizados depois. Os itens abaixo sao EXEMPLOS editaveis para mostrar o formato - trocar pelos produtos reais. Preco vazio ou 'sob consulta' aparece como 'Sob consulta'; preencher com o valor real quando houver (ex.: 'R$ 80,00'). Foto do produto: campo 'foto' com caminho em frontend/assets/ ou URL; vazio = sem foto.",
     "categorias": [
       {
         "nome": "Bolos",
@@ -66,7 +66,7 @@
       "id": "cardapio-pascoa",
       "titulo": "Cardápio de Páscoa!",
       "url": "",
-      "_instrucoes": "Item sazonal: com a url vazia ele fica escondido; na Pascoa, preencher a URL do cardapio para ele aparecer. O catalogo do dia a dia fica na secao interna da pagina (ver \"cardapio\" abaixo), nao depende deste link."
+      "_instrucoes": "Item sazonal: com a url vazia ele fica escondido; na Pascoa, preencher a URL do cardapio para ele aparecer. Os dados de \"cardapio\" abaixo ficam preservados na config, sem secao de catalogo na pagina."
     },
     {
       "destaque": true,
@@ -90,7 +90,7 @@
   ],
   "perfil": {
     "avatar": "assets/avatar.jpg",
-    "descricao": "Venha conferir nosso cardápio e fazer seu orçamento!",
+    "descricao": "Bolos, doces e salgados sob encomenda. Faça seu orçamento!",
     "nome": "Rebeca Rolim Confeitaria",
     "rodape": "Made in Cariri",
     "usuario": "@rebecarolim_confeitaria"

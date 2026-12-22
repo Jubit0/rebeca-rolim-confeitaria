@@ -1,7 +1,7 @@
-# Como editar links, catálogo e textos
+# Como editar links e textos
 
 Tudo que aparece na página mora em **um arquivo só**: `config/links.json`.
-Não precisa mexer em código para trocar link, preço ou texto — e a página
+Não precisa mexer em código para trocar link ou texto — e a página
 reflete a mudança sem reiniciar o servidor (a config é relida a cada acesso).
 
 ## Trocar ou adicionar um link
@@ -14,10 +14,11 @@ Na lista `"links"`, cada item tem `id`, `titulo`, `url` e `icone`
   "Cardápio de Páscoa" fica escondido fora de época: na Páscoa, é só
   preencher a URL que ele volta.
 - `"destaque": true` deixa o botão num rosa mais forte.
-- Dois itens são internos e não têm URL: `"tipo": "orcamento"` abre o
-  formulário da página e `"tipo": "catalogo"` rola até a seção do catálogo.
+- O item interno sem URL é `"tipo": "orcamento"`, que abre o formulário
+  da página. Um eventual item legado `"tipo": "catalogo"` é filtrado e
+  não aparece: a vitrine central foi removida.
 
-## Catálogo
+## Dados de cardápio guardados (sem vitrine)
 
 Em `"cardapio" > "categorias"`, cada categoria tem `nome` e `itens`.
 Cada item aceita:
@@ -29,9 +30,8 @@ Cada item aceita:
 | `preco` | Valor exibido. Vazio aparece como **"Sob consulta"** |
 | `foto` | Caminho em `frontend/assets/` ou URL. Vazio = sem foto |
 
-Os itens que vieram no arquivo são **exemplos editáveis** (estão marcados
-"(exemplo — editar)") — trocar pelos produtos e preços reais. Categoria
-sem itens não aparece na página.
+Os itens que vieram no arquivo são **exemplos editáveis** guardados na
+config/API; eles não são exibidos na página atual.
 
 ## WhatsApp do orçamento
 

@@ -1,7 +1,7 @@
 # Arquitetura
 
 ```
-config/links.json      <- única fonte de links, textos e catálogo
+config/links.json      <- única fonte de links e textos (cardápio guardado)
 backend/
   server.js            <- servidor HTTP (Node puro, sem dependências)
   config.js            <- lê/valida a config e monta a versão pública
@@ -34,7 +34,7 @@ data/cliques.jsonl     <- cliques registrados (fora do git)
 
 | Rota | Método | O que faz |
 |---|---|---|
-| `/api/config` | GET | Configuração pública (sem link morto, sem categoria vazia) |
+| `/api/config` | GET | Configuração pública (sem link morto/catálogo; cardápio preservado) |
 | `/api/cliques` | POST | Registra `{ "linkId": "..." }`; recusa id desconhecido |
 | `/api/estatisticas` | GET | `{ total, porLink }` a partir do arquivo de cliques |
 | `/api/saude` | GET | `{ "ok": true }` |

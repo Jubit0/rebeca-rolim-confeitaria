@@ -49,12 +49,12 @@ test('GET /api/config serve a configuração sem link morto', async () => {
   assert.equal(resposta.status, 200);
   const config = await resposta.json();
   const ids = config.links.map((link) => link.id);
-  // Item sazonal sem URL some; itens internos e o Instagram ficam.
-  assert.deepEqual(ids, ['orcamento', 'instagram', 'catalogo']);
+  // Item sazonal sem URL e o link legado de catálogo somem; orçamento e Instagram ficam.
+  assert.deepEqual(ids, ['orcamento', 'instagram']);
   assert.equal(config.whatsappNumero, '');
 });
 
-test('catálogo vem na config, categoria vazia some e preço vira "Sob consulta"', async () => {
+test('dados do cardápio continuam na config, categoria vazia some e preço vira "Sob consulta"', async () => {
   const config = await (await fetch(base + '/api/config')).json();
   assert.equal(config.cardapio.categorias.length, 1);
   assert.equal(config.cardapio.categorias[0].nome, 'Bolos');
@@ -77,12 +77,12 @@ test('clique é registrado e aparece nas estatísticas', async () => {
   await fetch(base + '/api/cliques', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ linkId: 'catalogo' }),
+    body: JSON.stringify({ linkId: 'orcamento' }),
   });
 
   const stats = await (await fetch(base + '/api/estatisticas')).json();
   assert.equal(stats.total, 3);
-  assert.deepEqual(stats.porLink, { instagram: 2, catalogo: 1 });
+  assert.deepEqual(stats.porLink, { instagram: 2, orcamento: 1 });
 });
 
 test('clique em link desconhecido é recusado', async () => {
@@ -97,7 +97,9 @@ test('clique em link desconhecido é recusado', async () => {
 test('frontend é servido na raiz e caminho fora da pasta é bloqueado', async () => {
   const pagina = await fetch(base + '/');
   assert.equal(pagina.status, 200);
-  assert.match(await pagina.text(), /Rebeca Rolim Confeitaria/);
+  const html = await pagina.text();
+  assert.match(html, /Rebeca Rolim Confeitaria/);
+  assert.doesNotMatch(html, /id="catalogo"|#catalogo/);
 
   const fuga = await fetch(base + '/../config/links.json');
   assert.notEqual(fuga.status, 200);
