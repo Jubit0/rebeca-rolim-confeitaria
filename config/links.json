@@ -1,0 +1,102 @@
+{
+  "_instrucoes": "Este é o único arquivo que precisa ser editado para trocar links, textos e cardápio. Guia completo em docs/como-editar-links.md. Link com \"url\" vazia não aparece na página — preencha a URL para ele voltar a aparecer.",
+  "cardapio": {
+    "_instrucoes": "Catalogo exibido dentro da propria pagina. Edite categorias, itens, descricoes e precos aqui. Os itens abaixo sao EXEMPLOS editaveis para mostrar o formato - trocar pelos produtos reais. Preco vazio ou 'sob consulta' aparece como 'Sob consulta'; preencher com o valor real quando houver (ex.: 'R$ 80,00'). Foto do produto: campo 'foto' com caminho em frontend/assets/ ou URL; vazio = sem foto.",
+    "categorias": [
+      {
+        "nome": "Bolos",
+        "itens": [
+          {
+            "nome": "Bolo de aniversário (exemplo — editar)",
+            "descricao": "Tamanho, recheio e decoração combinados na encomenda.",
+            "preco": "",
+            "foto": ""
+          },
+          {
+            "nome": "Bolo caseiro (exemplo — editar)",
+            "descricao": "Para o café da tarde, sabores a combinar.",
+            "preco": "",
+            "foto": ""
+          }
+        ]
+      },
+      {
+        "nome": "Doces",
+        "itens": [
+          {
+            "nome": "Docinhos de festa (exemplo — editar)",
+            "descricao": "Cento ou meio cento, sabores a combinar.",
+            "preco": "",
+            "foto": ""
+          },
+          {
+            "nome": "Doces finos (exemplo — editar)",
+            "descricao": "Para casamentos e eventos.",
+            "preco": "",
+            "foto": ""
+          }
+        ]
+      },
+      {
+        "nome": "Salgados",
+        "itens": [
+          {
+            "nome": "Salgados de festa (exemplo — editar)",
+            "descricao": "Cento ou meio cento, fritos ou assados.",
+            "preco": "",
+            "foto": ""
+          }
+        ]
+      }
+    ]
+  },
+  "formularioOrcamento": {
+    "tiposDeEncomenda": [
+      "Bolo",
+      "Doces",
+      "Bolo e doces",
+      "Outro"
+    ],
+    "titulo": "Pedir orçamento"
+  },
+  "links": [
+    {
+      "destaque": true,
+      "icone": "pascoa",
+      "id": "cardapio-pascoa",
+      "titulo": "Cardápio de Páscoa!",
+      "url": "",
+      "_instrucoes": "Item sazonal: com a url vazia ele fica escondido; na Pascoa, preencher a URL do cardapio para ele aparecer. O catalogo do dia a dia fica na secao interna da pagina (ver \"cardapio\" abaixo), nao depende deste link."
+    },
+    {
+      "destaque": true,
+      "icone": "dialogue",
+      "id": "orcamento",
+      "tipo": "orcamento",
+      "titulo": "Faça seu orçamento!"
+    },
+    {
+      "icone": "instagram",
+      "id": "instagram",
+      "titulo": "Instagram",
+      "url": "https://www.instagram.com/rebecarolim_confeitaria/"
+    },
+    {
+      "icone": "menu",
+      "id": "catalogo",
+      "titulo": "Catálogo",
+      "tipo": "catalogo"
+    }
+  ],
+  "perfil": {
+    "avatar": "assets/avatar.jpg",
+    "descricao": "Venha conferir nosso cardápio e fazer seu orçamento!",
+    "nome": "Rebeca Rolim Confeitaria",
+    "rodape": "Made in Cariri",
+    "usuario": "@rebecarolim_confeitaria"
+  },
+  "whatsapp": {
+    "_preencher": "PREENCHER: número do WhatsApp da confeitaria, só dígitos, com DDI e DDD. Exemplo de formato: 5588999999999. Enquanto estiver vazio, o formulário de orçamento avisa que o número ainda não foi configurado e não tenta abrir conversa nenhuma.",
+    "numero": ""
+  }
+}

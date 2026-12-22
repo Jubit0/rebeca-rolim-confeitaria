@@ -1,0 +1,14 @@
+{
+  "description": "Página de links da Rebeca Rolim Confeitaria: front-end próprio, API em Node sem dependências e links editáveis por arquivo de configuração.",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "name": "rebeca-rolim-confeitaria",
+  "private": true,
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "version": "1.0.0"
+}
