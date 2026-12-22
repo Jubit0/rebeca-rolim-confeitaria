@@ -15,7 +15,7 @@
 body {
   font-family: "Gabarito", system-ui, sans-serif;
   color: var(--texto);
-  background: url("../assets/background.jpg") center / cover no-repeat fixed;
+  background: linear-gradient(rgba(255,250,247,0.55), rgba(255,244,240,0.72)), url("../assets/background.jpg") center / cover no-repeat fixed;
   min-height: 100vh;
   font-size: 18px;
   line-height: 1.4;
