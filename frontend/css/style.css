@@ -244,3 +244,39 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   .campo-duplo { grid-template-columns: 1fr; }
   .descricao { font-size: 23px; }
 }
+
+/* ---------- Responsivo (320px → desktop) ---------- */
+html, body { overflow-x: clip; }
+img { max-width: 100%; }
+.avatar { width: min(112px, 38vw); height: auto; aspect-ratio: 1; }
+.usuario {
+  font-size: clamp(18px, 5.6vw, 22px);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.descricao { font-size: clamp(21px, 6.4vw, 26px); max-width: 100%; }
+.link-botao {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 54px; overflow-wrap: anywhere;
+}
+.botao-enviar { min-height: 54px; }
+.campo input, .campo select, .campo textarea { min-height: 50px; }
+.item > div { min-width: 0; }
+.item-nome, .item-descricao { overflow-wrap: break-word; }
+.secao-titulo { font-size: clamp(28px, 8vw, 34px); }
+
+@media (max-width: 640px) {
+  /* background-attachment: fixed trava/treme em navegadores mobile */
+  body { background-attachment: scroll; font-size: 17px; }
+  .pagina { padding-top: 28px; }
+}
+@media (max-width: 420px) {
+  .pagina { width: calc(100% - 24px); }
+  .secao { padding: 20px 16px; border-radius: 20px; }
+  .link-botao { padding: 13px 20px 13px 52px; }
+  .item { flex-wrap: wrap; }
+  .item-preco { margin-left: auto; }
+}
+@media (min-width: 900px) {
+  .pagina { width: min(500px, calc(100% - 48px)); padding-top: 56px; }
+}
